@@ -1,7 +1,7 @@
 body {
     background-color: #fffaf0;
     color: black;
-    font-family: Arial, sans-serif;
+    font-family: 'Nunito', sans-serif;
     margin: 0;
     height: 100vh;
     position: relative;
@@ -13,6 +13,18 @@ body {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    color: #554638;
+    pointer-events: none;
+}
+.welcome h1{
+    font-family: 'Caveat', sans-serif;
+    font-size: 64px;
+    margin-bottom: 10px;
+    letter-spacing: 0;
+}
+.welcome p{
+    font-size: 16px;
+    color: #8c7b68;
 }
 
 .object {
@@ -161,12 +173,12 @@ body {
     transition: scale 0.3s ease;
 }
 .socialIcons {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    align-items: start;
 }
-.socialIcons img:hover {
+.socialIcons a:hover img{
     scale: 1.15;
 }
 
@@ -309,3 +321,99 @@ body {
     margin-top: 0;
 }
 
+.portfolioLinks {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+.portfolioLinks a{
+    background-color: #e8dece;
+    color: #554638;
+    text-decoration: none;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    transition: scale 0.3s ease, box-shadow 0.3s ease;
+}
+.portfolioLinks img{
+    width: 100%;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    padding: 15px;
+    box-sizing: border-box;
+}
+.portfolioLinks h3{
+    margin: 15px 0 5px;
+    font-size: 20px;
+}
+.portfolioLinks p{
+    margin: 0 10px 15px;
+    font-size: 14px;
+}
+.portfolioLinks a:hover{
+    scale: 1.04;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+#socialsPanel {
+    width: 500px;
+    background-color: #fffaf0;
+    border: 2px solid #d6c8b5;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    color: #554638;
+}
+#socialsPanel h2{
+    text-align: center;
+    font-size: 28px;
+    margin-top: 0;
+}
+#socialsPanel p{
+    text-align: center;
+}
+
+.contactInfo{
+    text-align: center;
+    margin-top: 25px;
+    background-color: #f0e8da;
+    padding: 15px;
+    border-radius: 10px;
+}
+.contactInfo h3{
+    margin-top: 0;
+}
+
+.socialIcons span{
+    font-size: 12px;
+    white-space: nowrap;
+    transition: color 0.2s ease;
+}
+.socialIcons a:hover span{
+    color: steelblue;
+}
+.socialIcons a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: #554638;
+}
+
+.panel h2{
+    font-family: 'Caveat', cursive;
+    font-size: 36px;
+}
+
+.objectLabel {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Caveat', cursive;
+    font-size: 32px;
+    font-weight: 700;
+    color: #554638;
+    white-space: nowrap;
+}
