@@ -43,7 +43,8 @@ function openPanel(panel){
     overlay.classList.add("active");
 }
 
-socials.addEventListener("click", function(){
+socials.addEventListener("click", function(event){
+    if(hasDragged && event.detail !== 0) return;
     openPanel(socialsPanel);
 });
 
@@ -51,7 +52,8 @@ closeSocials.addEventListener("click", function(){
     closeAllPanels();
 });
 
-about.addEventListener("click", function(){
+about.addEventListener("click", function(event){
+    if(hasDragged && event.detail !== 0) return;
     openPanel(aboutPanel)
 });
 
@@ -59,7 +61,8 @@ closeAbout.addEventListener("click", function(){
     closeAllPanels();
 });
 
-interests.addEventListener("click", function(){
+interests.addEventListener("click", function(event){
+    if(hasDragged && event.detail !== 0) return;
     openPanel(interestsPanel);
 });
 
@@ -67,7 +70,8 @@ closeInterests.addEventListener("click", function(){
     closeAllPanels();
 });
 
-camera.addEventListener("click", function(){
+camera.addEventListener("click", function(event){
+    if(hasDragged && event.detail !== 0) return;
     openPanel(cameraPanel);
 });
 
@@ -98,5 +102,79 @@ hobbies.forEach(function(hobby) {
             hobbyDescription.textContent = hobby.dataset.description;
             hobbyDescription.classList.remove("fade");
         }, 150)
+    });
+});
+
+const objects = document.querySelectorAll(".object");
+
+let draggedObject = null;
+let startX = 0;
+let startY = 0;
+let originalX = 0;
+let originalY = 0;
+let hasDragged = false;
+
+objects.forEach(function(object){
+    object.addEventListener("pointerdown", function(event){
+        if(event.button !== 0) return;
+
+        draggedObject = object;
+
+        startX = event.clientX;
+        startY = event.clientY;
+
+        originalX = object.offsetLeft;
+        originalY = object.offsetTop;
+
+        hasDragged = false;
+
+        object.setPointerCapture(event.pointerId);
+        console.log(draggedObject.id);
+    })
+})
+
+document.addEventListener("pointermove", function(event){
+    if(draggedObject === null) return;
+    
+    const moveX = event.clientX - startX;
+    const moveY = event.clientY - startY;
+
+    if(Math.abs(moveX) > 5 || Math.abs(moveY) > 5){
+        hasDragged = true;
+    }
+
+    if(hasDragged){
+        draggedObject.classList.add("dragging");
+
+        let newX = originalX + moveX;
+        let newY = originalY + moveY;
+
+        const maxX = Math.max(0, window.innerWidth - draggedObject.offsetWidth);
+        const maxY = Math.max(0, window.innerHeight - draggedObject.offsetHeight);
+
+        newX = Math.max(0, Math.min(newX, maxX));
+        newY = Math.max(0, Math.min(newY, maxY));
+
+        draggedObject.style.left = `${newX}px`;
+        draggedObject.style.top = `${newY}px`
+    }
+});
+
+function stopDragging(){
+    if(draggedObject == null) return;
+
+    draggedObject.classList.remove("dragging");
+    draggedObject = null;
+}
+
+document.addEventListener("pointerup", stopDragging);
+document.addEventListener("pointercancel", stopDragging);
+
+const resetPositions = document.getElementById("resetPositions");
+
+resetPositions.addEventListener("click", function(){
+    objects.forEach(function(object){
+        object.style.left = "";
+        object.style.top = "";
     });
 });
