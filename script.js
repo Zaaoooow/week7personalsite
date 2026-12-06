@@ -19,11 +19,16 @@ const closeCamera = document.getElementById("closeCamera");
 
 const overlay = document.getElementById("overlay");
 
+const hobbies = document.querySelectorAll(".hobbyList li");
+const hobbyDescription = document.getElementById("hobbyDescription");
+
 
 console.log(socials);
 console.log(camera);
 console.log(about);
 console.log(interests);
+console.log(hobbies);
+
 
 function closeAllPanels(){
     socialsPanel.classList.remove("active");
@@ -79,3 +84,19 @@ document.addEventListener("keydown", function(event){
         closeAllPanels();
     }
 })
+
+hobbies.forEach(function(hobby) {
+    hobby.addEventListener("click", function() {
+        hobbies.forEach(function(item){
+            item.classList.remove("selected");
+        });
+        hobby.classList.add("selected");
+
+        hobbyDescription.classList.add("fade");
+
+        setTimeout(function(){
+            hobbyDescription.textContent = hobby.dataset.description;
+            hobbyDescription.classList.remove("fade");
+        }, 150)
+    });
+});

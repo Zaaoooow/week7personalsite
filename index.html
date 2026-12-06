@@ -16,8 +16,12 @@
             <button class="object imageObject" id="socials">
                 <img src="assets/socials.png" alt="Socials">
             </button>
-            <button class="object" id="about">About me</button>
-            <button class="object" id="interests">interests</button>
+            <button class="object imageObject" id="about">
+                <img src="assets/about.png" alt="About">
+            </button>
+            <button class="object imageObject" id="interests">
+                <img src="assets/interest.png" alt="Interests">
+            </button>
         </div>
 
         <div id="overlay"></div>
@@ -53,24 +57,44 @@
 
         <div class="panel" id="aboutPanel">
             <h2>About Me</h2>
-            <p>Hello! Welcome to my personal website.</p>
+            <img class="profilePicture" src="assets/pfp.png" alt="Profile Picture">
+            <div class="aboutIntro">
+                <p>Hello! I'm Zao short for Zhaohua!</p>
+                <p>
+                    I'm a high school student who enjoys programming, cycling, camera work, and playing guitar.
+                </p>
+                <p>
+                    I love learning new things and creating projects, especially filming videos and taking photos.       
+                </p>
+            </div>
             <button class="closeButton" id="closeAbout" aria-label="Close About Panel">x</button>
         </div>
 
         <div class="panel" id="interestsPanel">
             <h2>My Interests</h2>
             <h3>My Hobbies</h3>
-            <ul>
-                <li>Programming</li>
-                <li>Cycling</li>
-                <li>Photography</li>
-                <li>Videography</li>
-                <li>Playing guitar</li>
+            <ul class="hobbyList">
+                <li data-description="I enjoy maing games and learning new programming languages.">
+                    <button type="button">Programming</button>
+                </li>
+                <li data-description="I enjoy riding road bikes and fixies with my friends.">
+                    <button type="button">Cycling</button>
+                </li>
+                <li data-description="I enjoy capturing moments through Photography.">
+                    <button type="button">Photography</button>
+                </li>
+                <li data-description="I enjoy filming and editing videos.">
+                    <button type="button">Filmaking</button>
+                </li>
+                <li data-description="I enjoy playing guitar, learning jazz and improvising.">
+                    <button type="button">Playing Guitar</button>
+                </li>
             </ul>
+
+            <p id="hobbyDescription">Click a hobby to learn more!</p>
             <h3>My Wishlist</h3>
             <ul>
-                <li>Something I want</li>
-                <li>Something else I want</li>
+                <li>Nothing at the moment</li>
             </ul>
 
             <button class="closeButton" id="closeInterests" aria-label="Close Interests Panel">x</button>
