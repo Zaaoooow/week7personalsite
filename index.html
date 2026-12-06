@@ -10,8 +10,12 @@
             <p>Click an object to explore and learn more about me!</p>
         </div>
         <div class="objects">
-            <button class="object" id="camera">Camera</button>
-            <button class="object" id="socials">Socials</button>
+            <button class="object imageObject" id="camera">
+                <img src="assets/camera.png" alt="Camera">
+            </button>
+            <button class="object imageObject" id="socials">
+                <img src="assets/socials.png" alt="Socials">
+            </button>
             <button class="object" id="about">About me</button>
             <button class="object" id="interests">interests</button>
         </div>
@@ -22,19 +26,35 @@
             <h2>My Socials</h2>
             <p>Find me on these platforms!</p>
 
-            <div class="socialLinks">
+            <div class="socialIcons">
                 <a href="https://www.instagram.com/z.focuz" target="_blank" rel="noopener noreferrer">
-                    Instagram
+                    <img src="assets/socials/instagram.png" alt="instagram">
+                </a>
+
+                <a href="https://github.com/Zaaoooow" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/socials/github.png" alt="github">
+                </a>
+
+                <a href="https://www.tiktok.com/@z.focuz" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/socials/tiktok.png" alt="tiktok">
+                </a>
+                <a href="https://www.linkedin.com/in/zhaohua-wang-01967a314/" target="_blank" rel="noopener noreferrer">
+                    <img src="assets/socials/linkedin.png" alt="linkedin">
                 </a>
             </div>
 
-            <button id="closeSocials">close</button>
+            <div class="contactInfo">
+                <h3>Contact Me</h3>
+                <p>Email: <a href="mailto:Zaaoooow@gmail.com">Zaaoooow@gmail.com</a></p>
+            </div>
+
+            <button class="closeButton" id="closeSocials" aria-label="Close Social Panel">x</button>
         </div>
 
         <div class="panel" id="aboutPanel">
             <h2>About Me</h2>
             <p>Hello! Welcome to my personal website.</p>
-            <button id="closeAbout">close</button>
+            <button class="closeButton" id="closeAbout" aria-label="Close About Panel">x</button>
         </div>
 
         <div class="panel" id="interestsPanel">
@@ -53,7 +73,7 @@
                 <li>Something else I want</li>
             </ul>
 
-            <button id="closeInterests">close</button>
+            <button class="closeButton" id="closeInterests" aria-label="Close Interests Panel">x</button>
         </div>
 
         <div class="panel" id="cameraPanel">
@@ -67,7 +87,7 @@
                 </a>
             </div>
 
-            <button id="closeCamera">close</button>
+            <button class="closeButton" id="closeCamera" aria-label="Close Camera Panel">x</button>
         </div>
 
         <script src="script.js"></script>

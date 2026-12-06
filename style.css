@@ -18,8 +18,8 @@ body {
 .object {
     position: absolute;
     font-size: 20px;
-    width: 150px;
-    height: 80px;
+    width: 200px;
+    height: 50px;
     padding: 10px;
     margin: 0;
     border: 2px solid black;
@@ -39,7 +39,7 @@ body {
 }
 
 #socials {
-    color: red;
+    color: lightsalmon;
     top: 10%;
     left: 15%;
     transform: rotate(-15deg);
@@ -125,5 +125,73 @@ body {
     height: 100%;
     background-color: rgba(0, 0, 0, 0.5);
     z-index: 5;
-    display: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s;
 }
+
+#overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.closeButton {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    border-radius: 50%;
+    background-color: #eeeeee;
+    font-size: 24px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, scale 0.2s ease;
+}
+
+.closeButton:hover {
+    background-color: #dddddd;
+    scale: 1.1;
+}
+
+.socialIcons img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    transition: scale 0.3s ease;
+}
+.socialIcons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.socialIcons img:hover {
+    scale: 1.15;
+}
+
+.contactInfo {
+    text-align: center;
+    margin-top: 25px;
+}
+.contactInfo a {
+    color: steelblue;
+    text-decoration: none;
+}
+.contactInfo a:hover {
+    text-decoration: underline;
+}
+
+.imageObject {
+    background-color: transparent;
+    border: none;
+    padding: 0;
+    width: 400px;
+    height: 400px;
+}
+.imageObject img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+

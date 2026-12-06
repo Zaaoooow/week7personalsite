@@ -30,12 +30,12 @@ function closeAllPanels(){
     aboutPanel.classList.remove("active");
     interestsPanel.classList.remove("active");
     cameraPanel.classList.remove("active");
-    overlay.style.display = "none";
+    overlay.classList.remove("active");
 }
 function openPanel(panel){
     closeAllPanels();
     panel.classList.add("active");
-    overlay.style.display = "block";
+    overlay.classList.add("active");
 }
 
 socials.addEventListener("click", function(){
