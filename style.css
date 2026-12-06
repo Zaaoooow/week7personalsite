@@ -27,6 +27,7 @@ body {
     background-color: white;
     transition: scale 0.3s ease;
     cursor: pointer;
+    animation: float 4s ease-in-out infinite;
 }
 .object:hover {
     scale: 1.1;
@@ -42,21 +43,25 @@ body {
     top: 10%;
     left: 15%;
     transform: rotate(-15deg);
+    animation-delay: -3s;
 }
-#photography {
+#camera {
     top: 10%;
     left: 70%;
     transform: rotate(15deg);
+    animation-delay: -1s;
 }
 #about {
     top: 65%;
     left: 20%;
     transform: rotate(15deg);
+    animation-delay: -1.5s;
 }
 #interests {
     top: 60%;
     left: 65%;
     transform: rotate(-15deg);
+    animation-delay: -2s;
 }
 
 @keyframes float {
@@ -69,4 +74,38 @@ body {
     100% {
         translate: 0 0;
     }
+}
+
+.panel {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    z-index: 10;
+    display: none;
+}
+
+.socialLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.socialLinks a {
+    background-color: lightblue;
+    color: black;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.socialLinks a:hover {
+    background-color: skyblue;
 }
