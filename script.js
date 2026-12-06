@@ -1,7 +1,7 @@
 console.log("Website loaded!");
 
 const socials = document.getElementById("socials");
-const photography = document.getElementById("photography");
+const camera = document.getElementById("camera");
 const about = document.getElementById("about")
 const interests = document.getElementById("interests");
 
@@ -14,32 +14,68 @@ const closeAbout = document.getElementById("closeAbout");
 const interestsPanel = document.getElementById("interestsPanel");
 const closeInterests = document.getElementById("closeInterests");
 
+const cameraPanel = document.getElementById("cameraPanel");
+const closeCamera = document.getElementById("closeCamera");
+
+const overlay = document.getElementById("overlay");
+
+
 console.log(socials);
-console.log(photography);
+console.log(camera);
 console.log(about);
 console.log(interests);
 
+function closeAllPanels(){
+    socialsPanel.classList.remove("active");
+    aboutPanel.classList.remove("active");
+    interestsPanel.classList.remove("active");
+    cameraPanel.classList.remove("active");
+    overlay.style.display = "none";
+}
+function openPanel(panel){
+    closeAllPanels();
+    panel.classList.add("active");
+    overlay.style.display = "block";
+}
+
 socials.addEventListener("click", function(){
-    socialsPanel.style.display = "block";
+    openPanel(socialsPanel);
 });
 
 closeSocials.addEventListener("click", function(){
-    socialsPanel.style.display = "none";
+    closeAllPanels();
 });
 
 about.addEventListener("click", function(){
-    aboutPanel.style.display = "block";
+    openPanel(aboutPanel)
 });
 
 closeAbout.addEventListener("click", function(){
-    aboutPanel.style.display = "none";
+    closeAllPanels();
 });
 
 interests.addEventListener("click", function(){
-    interestsPanel.style.display = "block";
+    openPanel(interestsPanel);
 });
 
 closeInterests.addEventListener("click", function(){
-    interestsPanel.style.display = "none";
+    closeAllPanels();
 });
 
+camera.addEventListener("click", function(){
+    openPanel(cameraPanel);
+});
+
+closeCamera.addEventListener("click", function(){
+    closeAllPanels();
+});
+
+overlay.addEventListener("click", function(){
+    closeAllPanels();     
+})
+
+document.addEventListener("keydown", function(event){
+    if(event.key == "Escape"){
+        closeAllPanels();
+    }
+})
