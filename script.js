@@ -120,6 +120,11 @@ objects.forEach(function(object){
 
         draggedObject = object;
 
+        objects.forEach(function(item){
+            item.classList.remove("onTop");
+        });
+        object.classList.add("onTop");
+
         startX = event.clientX;
         startY = event.clientY;
 
@@ -176,5 +181,6 @@ resetPositions.addEventListener("click", function(){
     objects.forEach(function(object){
         object.style.left = "";
         object.style.top = "";
+        object.classList.remove("onTop");
     });
 });
