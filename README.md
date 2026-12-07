@@ -12,5 +12,5 @@ I used html for buttons and texts and i used css to control the attributes of th
 I also use my own photography that i shot to make the website look more alive which i think is really nice.
 
 <img width="2519" height="1327" alt="Screenshot 2026-12-07 004628" src="https://github.com/user-attachments/assets/507244a4-2e55-4f84-a7c7-6bfa6482335d" />
-<img width="2518" height="1328" alt="Screenshot 2026-12-07 004641" src="https://github.com/user-attachments/assets/ae0ccb5f-f7a5-4f2a-a4a3-1d5b05605e7b" />
+<img width="2515" height="1328" alt="Screenshot 2026-12-07 004614" src="https://github.com/user-attachments/assets/87278013-8d96-4f91-b0b6-258f366c65e7" />
 <img width="2517" height="1399" alt="Screenshot 2026-12-07 004634" src="https://github.com/user-attachments/assets/b57da9a4-7ec3-44ac-a8a8-2df1880569b1" />
