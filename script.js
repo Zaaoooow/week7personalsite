@@ -141,8 +141,8 @@ objects.forEach(function(object){
 document.addEventListener("pointermove", function(event){
     if(draggedObject === null) return;
     
-    const moveX = event.clientX - startX;
-    const moveY = event.clientY - startY;
+    const moveX = (event.clientX - startX) / websiteScale;
+    const moveY = (event.clientY - startY) / websiteScale;
 
     if(Math.abs(moveX) > 5 || Math.abs(moveY) > 5){
         hasDragged = true;
@@ -154,8 +154,8 @@ document.addEventListener("pointermove", function(event){
         let newX = originalX + moveX;
         let newY = originalY + moveY;
 
-        const maxX = Math.max(0, window.innerWidth - draggedObject.offsetWidth);
-        const maxY = Math.max(0, window.innerHeight - draggedObject.offsetHeight);
+        const maxX = Math.max(0, baseWidth - draggedObject.offsetWidth);
+        const maxY = Math.max(0, baseHeight - draggedObject.offsetHeight);
 
         newX = Math.max(0, Math.min(newX, maxX));
         newY = Math.max(0, Math.min(newY, maxY));
@@ -184,3 +184,25 @@ resetPositions.addEventListener("click", function(){
         object.classList.remove("onTop");
     });
 });
+
+console.log(window.innerWidth, window.innerHeight);
+
+const website = document.getElementById("website");
+
+const baseWidth = 2518;
+const baseHeight = 1327;
+
+let websiteScale = 1;
+
+function resizeWebsite(){
+    const scaleX = window.innerWidth / baseWidth;
+    const scaleY = window.innerHeight / baseHeight;
+
+    websiteScale = Math.min(scaleX, scaleY);
+
+    website.style.transform = `translate(-50%, -50%) scale(${websiteScale})`;
+}
+
+window.addEventListener("resize", resizeWebsite);
+
+resizeWebsite();

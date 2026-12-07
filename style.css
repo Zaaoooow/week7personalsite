@@ -561,3 +561,23 @@ body {
     width: 210px;
     transform: rotate(7deg);
 }
+
+#website {
+    position: absolute;
+    width: 2518px;
+    height: 1327px;
+    top: 50%;
+    left: 50%;
+    transform-origin: center;
+    transform: translate(-50%, -50%);
+}
+
+body{
+    overflow: hidden;
+}
+
+.object {
+    width: 100%;
+    height: 100%;
+}
+

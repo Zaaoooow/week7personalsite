@@ -6,185 +6,187 @@
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <div class="welcome">
-            <img class="welcomePicture" src="assets/pfp2.png" alt="Picture of me">
-            <h1>Hey, I'm Zao!</h1>
-            <p class="shortIntro">
-                I'm a high school sophmore in Elk Grove, California,
-                and I am very passionate about the things I like to do.
-                My favorite things to do are photography if you can't already tell, socializing, and learning new things!
-            </p>
-
-            <p class="instructions">
-                Click or drag the objects around to explore my website!
-            </p>
-        </div>
-
-        <div class="photographs">
-            <figure class="polaroid" id="photo1">
-                <img src="assets/photo1.jpeg" alt="p1">
-                <figcaption>Golden Gate Bridge</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo2">
-                <img src="assets/photo2.jpeg" alt="p2">
-                <figcaption>Flying Right Above</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo3">
-                <img src="assets/photo3.jpg" alt="p3">
-                <figcaption>Street Photoshoot</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo4">
-                <img src="assets/photo4.jpg" alt="p4">
-                <figcaption>Sunrise Ride 5am</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo5">
-                <img src="assets/photo5.jpeg" alt="p5">
-                <figcaption>Skier Hiding</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo6">
-                <img src="assets/photo6.jpeg" alt="p6">
-                <figcaption>Four Seagulls In Symmetry</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo7">
-                <img src="assets/photo7.JPG" alt="p7">
-                <figcaption>Sheeps Brought To The Canals</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo8">
-                <img src="assets/photo8.jpg" alt="p8">
-                <figcaption>Calm Luh Kitty</figcaption>
-            </figure>
-
-            <figure class="polaroid" id="photo9">
-                <img src="assets/photo9.jpg" alt="p9">
-                <figcaption>Phone Station Aura</figcaption>
-            </figure>
-
-            </figure>
-        </div>
-        <div class="objects">
-            <button class="object imageObject" id="camera">
-                <img src="assets/camera.png" alt="Camera" draggable="false">
-                <span class="objectLabel">My Portfolio</span>
-            </button>
-            <button class="object imageObject" id="socials">
-                <img src="assets/socials.png" alt="Socials" draggable="false">
-            </button>
-            <button class="object imageObject" id="about">
-                <img src="assets/about.png" alt="About" draggable="false">
-                <span class="objectLabel">About Me</span>
-            </button>
-            <button class="object imageObject" id="interests">
-                <img src="assets/interest.png" alt="Interests" draggable="false">
-            </button>
-        </div>
-        
-        <button id="resetPositions">Reset Layout</button>
-        
-        <div id="overlay"></div>
-
-        <div class="panel" id="socialsPanel">
-            <h2>My Socials</h2>
-            <p>Find me on these platforms!</p>
-
-            <div class="socialIcons">
-                <a href="https://www.instagram.com/z.focuz" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/socials/instagram.png" alt="instagram">
-                    <span>@z.focuz</span>
-                </a>
-
-                <a href="https://github.com/Zaaoooow" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/socials/github.png" alt="github">
-                    <span>@Zaaoooow</span>
-                </a>
-
-                <a href="https://www.tiktok.com/@z.focuz" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/socials/tiktok.png" alt="tiktok">
-                    <span>@z.focuz</span>
-                </a>
-                <a href="https://www.linkedin.com/in/zhaohua-wang-01967a314/" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/socials/linkedin.png" alt="linkedin">
-                    <span>Zhaohua Wang</span>
-                </a>
-            </div>
-
-            <div class="contactInfo">
-                <h3>Contact Me</h3>
-                <p>Email: <a href="mailto:Zaaoooow@gmail.com">Zaaoooow@gmail.com</a></p>
-            </div>
-
-            <button class="closeButton" id="closeSocials" aria-label="Close Social Panel">x</button>
-        </div>
-
-        <div class="panel" id="aboutPanel">
-            <h2>About Me</h2>
-            <img class="profilePicture" src="assets/pfp.png" alt="Profile Picture">
-            <div class="aboutIntro">
-                <p>Hello! I'm Zao short for Zhaohua!</p>
-                <p>
-                    I'm a high school student who enjoys programming, cycling, camera work, and playing guitar.
+        <div id="website">
+            <div class="welcome">
+                <img class="welcomePicture" src="assets/pfp2.png" alt="Picture of me">
+                <h1>Hey, I'm Zao!</h1>
+                <p class="shortIntro">
+                    I'm a high school sophmore in Elk Grove, California,
+                    and I am very passionate about the things I like to do.
+                    My favorite things to do are photography if you can't already tell, socializing, and learning new things!
                 </p>
-                <p>
-                    I love learning new things and creating projects, especially filming videos and taking photos.       
+
+                <p class="instructions">
+                    Click or drag the objects around to explore my website!
                 </p>
             </div>
-            <button class="closeButton" id="closeAbout" aria-label="Close About Panel">x</button>
-        </div>
 
-        <div class="panel" id="interestsPanel">
-            <h2>My Interests</h2>
-            <h3>My Hobbies</h3>
-            <ul class="hobbyList">
-                <li data-description="I enjoy maing games and learning new programming languages.">
-                    <button type="button">Programming</button>
-                </li>
-                <li data-description="I enjoy riding road bikes and fixies with my friends.">
-                    <button type="button">Cycling</button>
-                </li>
-                <li data-description="I enjoy capturing moments through Photography.">
-                    <button type="button">Photography</button>
-                </li>
-                <li data-description="I enjoy filming and editing videos.">
-                    <button type="button">Filmaking</button>
-                </li>
-                <li data-description="I enjoy playing guitar, learning jazz and improvising.">
-                    <button type="button">Playing Guitar</button>
-                </li>
-            </ul>
+            <div class="photographs">
+                <figure class="polaroid" id="photo1">
+                    <img src="assets/photo1.jpeg" alt="p1">
+                    <figcaption>Golden Gate Bridge</figcaption>
+                </figure>
 
-            <p id="hobbyDescription">Click a hobby to learn more!</p>
-            <h3>My Wishlist</h3>
-            <ul>
-                <li>Nothing at the moment</li>
-            </ul>
+                <figure class="polaroid" id="photo2">
+                    <img src="assets/photo2.jpeg" alt="p2">
+                    <figcaption>Flying Right Above</figcaption>
+                </figure>
 
-            <button class="closeButton" id="closeInterests" aria-label="Close Interests Panel">x</button>
-        </div>
+                <figure class="polaroid" id="photo3">
+                    <img src="assets/photo3.jpg" alt="p3">
+                    <figcaption>Street Photoshoot</figcaption>
+                </figure>
 
-        <div class="panel" id="cameraPanel">
-            <h2>Camera</h2>
-            <div class="portfolioLinks">
-                <a href="https://zao.pixieset.com" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/photo.png" alt="Photography">
-                    <h3>Photography</h3>
-                    <p>Explore my photos!</p>
-                </a>
-                <a href="https://www.tiktok.com/@z.focuz" target="_blank" rel="noopener noreferrer">
-                    <img src="assets/film.png" alt="Videography">
-                    <h3>Video/Filmmaking</h3>
-                    <p>Explore my videos!</p>
-                </a>
+                <figure class="polaroid" id="photo4">
+                    <img src="assets/photo4.jpg" alt="p4">
+                    <figcaption>Sunrise Ride 5am</figcaption>
+                </figure>
+
+                <figure class="polaroid" id="photo5">
+                    <img src="assets/photo5.jpeg" alt="p5">
+                    <figcaption>Skier Hiding</figcaption>
+                </figure>
+
+                <figure class="polaroid" id="photo6">
+                    <img src="assets/photo6.jpeg" alt="p6">
+                    <figcaption>Four Seagulls In Symmetry</figcaption>
+                </figure>
+
+                <figure class="polaroid" id="photo7">
+                    <img src="assets/photo7.JPG" alt="p7">
+                    <figcaption>Sheeps Brought To The Canals</figcaption>
+                </figure>
+
+                <figure class="polaroid" id="photo8">
+                    <img src="assets/photo8.jpg" alt="p8">
+                    <figcaption>Calm Luh Kitty</figcaption>
+                </figure>
+
+                <figure class="polaroid" id="photo9">
+                    <img src="assets/photo9.jpg" alt="p9">
+                    <figcaption>Phone Station Aura</figcaption>
+                </figure>
+
+                </figure>
+            </div>
+            <div class="objects">
+                <button class="object imageObject" id="camera">
+                    <img src="assets/camera.png" alt="Camera" draggable="false">
+                    <span class="objectLabel">My Portfolio</span>
+                </button>
+                <button class="object imageObject" id="socials">
+                    <img src="assets/socials.png" alt="Socials" draggable="false">
+                </button>
+                <button class="object imageObject" id="about">
+                    <img src="assets/about.png" alt="About" draggable="false">
+                    <span class="objectLabel">About Me</span>
+                </button>
+                <button class="object imageObject" id="interests">
+                    <img src="assets/interest.png" alt="Interests" draggable="false">
+                </button>
+            </div>
+            
+            <button id="resetPositions">Reset Layout</button>
+            
+            <div id="overlay"></div>
+
+            <div class="panel" id="socialsPanel">
+                <h2>My Socials</h2>
+                <p>Find me on these platforms!</p>
+
+                <div class="socialIcons">
+                    <a href="https://www.instagram.com/z.focuz" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/socials/instagram.png" alt="instagram">
+                        <span>@z.focuz</span>
+                    </a>
+
+                    <a href="https://github.com/Zaaoooow" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/socials/github.png" alt="github">
+                        <span>@Zaaoooow</span>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@z.focuz" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/socials/tiktok.png" alt="tiktok">
+                        <span>@z.focuz</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/zhaohua-wang-01967a314/" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/socials/linkedin.png" alt="linkedin">
+                        <span>Zhaohua Wang</span>
+                    </a>
+                </div>
+
+                <div class="contactInfo">
+                    <h3>Contact Me</h3>
+                    <p>Email: <a href="mailto:Zaaoooow@gmail.com">Zaaoooow@gmail.com</a></p>
+                </div>
+
+                <button class="closeButton" id="closeSocials" aria-label="Close Social Panel">x</button>
             </div>
 
-            <button class="closeButton" id="closeCamera" aria-label="Close Camera Panel">x</button>
-        </div>
+            <div class="panel" id="aboutPanel">
+                <h2>About Me</h2>
+                <img class="profilePicture" src="assets/pfp.png" alt="Profile Picture">
+                <div class="aboutIntro">
+                    <p>Hello! I'm Zao short for Zhaohua!</p>
+                    <p>
+                        I'm a high school student who enjoys programming, cycling, camera work, and playing guitar.
+                    </p>
+                    <p>
+                        I love learning new things and creating projects, especially filming videos and taking photos.       
+                    </p>
+                </div>
+                <button class="closeButton" id="closeAbout" aria-label="Close About Panel">x</button>
+            </div>
 
-        <script src="script.js"></script>
+            <div class="panel" id="interestsPanel">
+                <h2>My Interests</h2>
+                <h3>My Hobbies</h3>
+                <ul class="hobbyList">
+                    <li data-description="I enjoy maing games and learning new programming languages.">
+                        <button type="button">Programming</button>
+                    </li>
+                    <li data-description="I enjoy riding road bikes and fixies with my friends.">
+                        <button type="button">Cycling</button>
+                    </li>
+                    <li data-description="I enjoy capturing moments through Photography.">
+                        <button type="button">Photography</button>
+                    </li>
+                    <li data-description="I enjoy filming and editing videos.">
+                        <button type="button">Filmaking</button>
+                    </li>
+                    <li data-description="I enjoy playing guitar, learning jazz and improvising.">
+                        <button type="button">Playing Guitar</button>
+                    </li>
+                </ul>
+
+                <p id="hobbyDescription">Click a hobby to learn more!</p>
+                <h3>My Wishlist</h3>
+                <ul>
+                    <li>Nothing at the moment</li>
+                </ul>
+
+                <button class="closeButton" id="closeInterests" aria-label="Close Interests Panel">x</button>
+            </div>
+
+            <div class="panel" id="cameraPanel">
+                <h2>Camera</h2>
+                <div class="portfolioLinks">
+                    <a href="https://zao.pixieset.com" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/photo.png" alt="Photography">
+                        <h3>Photography</h3>
+                        <p>Explore my photos!</p>
+                    </a>
+                    <a href="https://www.tiktok.com/@z.focuz" target="_blank" rel="noopener noreferrer">
+                        <img src="assets/film.png" alt="Videography">
+                        <h3>Video/Filmmaking</h3>
+                        <p>Explore my videos!</p>
+                    </a>
+                </div>
+
+                <button class="closeButton" id="closeCamera" aria-label="Close Camera Panel">x</button>
+            </div>
+
+            <script src="script.js"></script>
+        </div>
     </body>
 </html>
