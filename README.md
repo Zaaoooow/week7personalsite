@@ -1,13 +1,16 @@
 **MY PERSONAL WEBSITE**
-This is my personal website that tells you everything you basically need to know about me, and it is also my first website, i am very proud of myself for making this in 8 hours.
+
+-This is my personal website that tells you everything you basically need to know about me, and it is also my first website, i am very proud of myself for making this in 8 hours.
 
 **WHY:**
-I am also running an event called Cocoa with Hack Club to teach teenagers website development and make their own personal sites, and since i was accepted as co-host, i decided to learn it within the weeks.
+
+-I am also running an event called Cocoa with Hack Club to teach teenagers website development and make their own personal sites, and since i was accepted as co-host, i decided to learn it within the weeks.
 I have, to prepare to teach other people. This will also give hope for other teenagers because the event is 12 hours long and i made this in 8 hours so, so can they.
 I also think that it isn't that difficult as long as you have some coding background but even without coding knowledge prior, you can still do it in under 12 hours.
 
 **HOW:**
-I used html for buttons and texts and i used css to control the attributes of those, then i used javascript for basic animations and functionality.
+
+-I used html for buttons and texts and i used css to control the attributes of those, then i used javascript for basic animations and functionality.
 I also use my own photography that i shot to make the website look more alive which i think is really nice.
 
 **HOW TO RUN**
